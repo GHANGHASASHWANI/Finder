@@ -1,5 +1,36 @@
 [
  {
+  "id": "Bosch Global Software Technologies::744000165535449",
+  "company": "Bosch Global Software Technologies",
+  "title": "Embedded SW Developer",
+  "location": "bangalore, in",
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165535449",
+  "posted": "2026-12-06T08:41:10.723000+00:00",
+  "dept": "",
+  "comp": "",
+  "tier": 5,
+  "segment": "MNC Engineering",
+  "location_group": "South India",
+  "min_years": null,
+  "exp_note": "",
+  "fit": "doubtful",
+  "role_type": "SWE",
+  "skills_matched": [],
+  "skills_to_learn": [
+   "Embedded C",
+   "CAN",
+   "Device Drivers",
+   "Hardware Schematics"
+  ],
+  "match_pct": 0,
+  "priority": 4.4,
+  "est_ctc_lpa": "~5-8",
+  "found_at": "2026-12-06T13:09:05.078148+00:00",
+  "first_check": false,
+  "ai_reason": "AI thinks it is not a fit but quoted nothing: it is not a software/tech role",
+  "ai_by": "gemini"
+ },
+ {
   "id": "LeadSquared::a6ab279134b25a",
   "company": "LeadSquared",
   "title": "SDET- Notespark",
