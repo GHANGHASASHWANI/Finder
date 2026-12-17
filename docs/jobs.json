@@ -1,5 +1,53 @@
 [
  {
+  "id": "PayPal::/job/Chennai-Tamil-Nadu-India/Software-Engineer--Fullstack_R0139730-1",
+  "company": "PayPal",
+  "title": "Software Engineer, Fullstack",
+  "location": "Chennai, Tamil Nadu, India",
+  "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chennai-Tamil-Nadu-India/Software-Engineer--Fullstack_R0139730-1",
+  "posted": "2026-12-17T20:41:33.047594+00:00",
+  "dept": "",
+  "comp": "",
+  "tier": 3,
+  "segment": "Quant/Finance",
+  "location_group": "South India",
+  "min_years": null,
+  "exp_note": "",
+  "fit": "unverified",
+  "role_type": "Full-stack",
+  "skills_matched": [],
+  "skills_to_learn": [],
+  "match_pct": null,
+  "priority": 6.2,
+  "est_ctc_lpa": "~25-35",
+  "found_at": "2026-12-17T20:26:37.440345+00:00",
+  "first_check": false
+ },
+ {
+  "id": "American Express::26017692",
+  "company": "American Express",
+  "title": "AI Engineer I",
+  "location": "Bengaluru, KA, India",
+  "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017692",
+  "posted": "2026-12-17T00:00:00+00:00",
+  "dept": "",
+  "comp": "",
+  "tier": 4,
+  "segment": "Quant/Finance",
+  "location_group": "South India",
+  "min_years": null,
+  "exp_note": "",
+  "fit": "unverified",
+  "role_type": "AI/ML",
+  "skills_matched": [],
+  "skills_to_learn": [],
+  "match_pct": null,
+  "priority": 5.6,
+  "est_ctc_lpa": "~18-25",
+  "found_at": "2026-12-17T20:26:37.440345+00:00",
+  "first_check": false
+ },
+ {
   "id": "PayPal::/job/Bangalore-Karnataka-India/Software-Engineer--iOS_R0139495",
   "company": "PayPal",
   "title": "Software Engineer, iOS",
@@ -39,7 +87,7 @@
   "location_group": "South India",
   "min_years": null,
   "exp_note": "",
-  "fit": "open",
+  "fit": "doubtful",
   "role_type": "DevOps/SRE/Cloud",
   "skills_matched": [
    "CI/CD",
@@ -52,17 +100,20 @@
    "REST APIs"
   ],
   "skills_to_learn": [
-   "Ansible",
    "Kubernetes",
-   "ML basics",
-   "Prometheus/Grafana",
-   "Terraform"
+   "Terraform",
+   "Argo CD",
+   "Prometheus",
+   "Grafana",
+   "Ansible"
   ],
   "match_pct": 62,
   "priority": 7.4,
   "est_ctc_lpa": "35-45",
   "found_at": "2026-12-17T14:59:17.829840+00:00",
-  "first_check": false
+  "first_check": false,
+  "ai_reason": "mid-level duties: Own end-to-end workstreams within Corporate SRE",
+  "ai_by": "gemini"
  },
  {
   "id": "Philips::/job/Pune/Systems-Engineer_596048",
