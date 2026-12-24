@@ -1,5 +1,45 @@
 [
  {
+  "id": "Optum (UnitedHealth Group)::https://careers.unitedhealthgroup.com/job/bengaluru/software-engineer/34088/104988077792",
+  "company": "Optum (UnitedHealth Group)",
+  "title": "Software Engineer",
+  "location": "Bengaluru, Karnataka",
+  "url": "https://careers.unitedhealthgroup.com/job/bengaluru/software-engineer/34088/104988077792",
+  "posted": null,
+  "dept": "",
+  "comp": "",
+  "tier": 5,
+  "segment": "Global SaaS/Infra",
+  "location_group": "South India",
+  "min_years": null,
+  "exp_note": "",
+  "fit": "open",
+  "role_type": "Full-stack",
+  "skills_matched": [
+   "Git",
+   "Python",
+   "RAG",
+   "React",
+   "SQL",
+   "Vector DBs"
+  ],
+  "skills_to_learn": [
+   "C# .NET",
+   "Azure",
+   "MS SQL",
+   "Power BI",
+   "Pandas",
+   "C#"
+  ],
+  "match_pct": 67,
+  "priority": 6.5,
+  "est_ctc_lpa": "~12-16",
+  "found_at": "2026-12-24T05:54:49.395274+00:00",
+  "first_check": false,
+  "ai_reason": "No experience requirements or seniority are specified in the posting.",
+  "ai_by": "gemini"
+ },
+ {
   "id": "Google::137868421533442758",
   "company": "Google",
   "title": "API Management Engineer",
