@@ -1,5 +1,33 @@
 [
  {
+  "id": "LinkedIn::https://in.linkedin.com/jobs/view/software-engineer-full-stack-msft-at-linkedin-4503037962?position=5&pageNum=0&refId=lqk%2FQmuN1GJf2ejOGGbAZw%3D%3D&trackingId=bjV14%2FIuCsqC6o7HeWxsLg%3D%3D",
+  "company": "LinkedIn",
+  "title": "Software Engineer- Full stack (MSFT)",
+  "location": "",
+  "url": "https://in.linkedin.com/jobs/view/software-engineer-full-stack-msft-at-linkedin-4503037962?position=5&pageNum=0&refId=lqk%2FQmuN1GJf2ejOGGbAZw%3D%3D&trackingId=bjV14%2FIuCsqC6o7HeWxsLg%3D%3D",
+  "posted": null,
+  "dept": "",
+  "comp": "",
+  "tier": 1,
+  "segment": "Big Tech/MNC",
+  "location_group": "Unknown (check page)",
+  "min_years": null,
+  "exp_note": "",
+  "fit": "open",
+  "role_type": "Full-stack",
+  "skills_matched": [
+   "Networking basics"
+  ],
+  "skills_to_learn": [],
+  "match_pct": 100,
+  "priority": 9.0,
+  "est_ctc_lpa": "40-50",
+  "found_at": "2026-12-26T23:29:49.923118+00:00",
+  "first_check": false,
+  "ai_reason": "Job description content is incomplete and lacks specific requirements.",
+  "ai_by": "gemini"
+ },
+ {
   "id": "Honeywell::164541",
   "company": "Honeywell",
   "title": "Software Engr I",
