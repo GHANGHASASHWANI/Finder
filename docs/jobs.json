@@ -1,5 +1,33 @@
 [
  {
+  "id": "LinkedIn::https://in.linkedin.com/jobs/view/software-engineer-full-stack-msft-at-linkedin-4503037962?position=5&pageNum=0&refId=yL5J38R0nq9tLbH589qPow%3D%3D&trackingId=D2sxGcI0UvZKkcJc%2Fu9GnA%3D%3D",
+  "company": "LinkedIn",
+  "title": "Software Engineer- Full stack (MSFT)",
+  "location": "",
+  "url": "https://in.linkedin.com/jobs/view/software-engineer-full-stack-msft-at-linkedin-4503037962?position=5&pageNum=0&refId=yL5J38R0nq9tLbH589qPow%3D%3D&trackingId=D2sxGcI0UvZKkcJc%2Fu9GnA%3D%3D",
+  "posted": null,
+  "dept": "",
+  "comp": "",
+  "tier": 1,
+  "segment": "Big Tech/MNC",
+  "location_group": "Unknown (check page)",
+  "min_years": null,
+  "exp_note": "",
+  "fit": "open",
+  "role_type": "Full-stack",
+  "skills_matched": [
+   "Networking basics"
+  ],
+  "skills_to_learn": [],
+  "match_pct": 100,
+  "priority": 9.0,
+  "est_ctc_lpa": "40-50",
+  "found_at": "2026-12-29T22:06:28.196709+00:00",
+  "first_check": false,
+  "ai_reason": "Job description text is just generic LinkedIn landing page content with no specific job details.",
+  "ai_by": "gemini"
+ },
+ {
   "id": "Arcesium::4853118007",
   "company": "Arcesium",
   "title": "Software Engineer - Test Engineering",
@@ -1192,29 +1220,5 @@
   "first_check": false,
   "ai_reason": "Asks for 1+ years experience, which fits the candidate's internship-inclusive experience.",
   "ai_by": "gemini"
- },
- {
-  "id": "JPMorgan Chase::210818232",
-  "company": "JPMorgan Chase",
-  "title": "Data Scientist Associate",
-  "location": "Bengaluru, Karnataka, India",
-  "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818232",
-  "posted": "2026-12-18T00:00:00+00:00",
-  "dept": "",
-  "comp": "",
-  "tier": 4,
-  "segment": "Quant/Finance",
-  "location_group": "South India",
-  "min_years": null,
-  "exp_note": "",
-  "fit": "unverified",
-  "role_type": "SWE",
-  "skills_matched": [],
-  "skills_to_learn": [],
-  "match_pct": null,
-  "priority": 5.6,
-  "est_ctc_lpa": "~18-22",
-  "found_at": "2026-12-19T13:58:52.765541+00:00",
-  "first_check": false
  }
 ]
