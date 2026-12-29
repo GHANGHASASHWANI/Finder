@@ -1,5 +1,33 @@
 [
  {
+  "id": "LinkedIn::https://in.linkedin.com/jobs/view/software-engineer-full-stack-msft-at-linkedin-4503037962?position=5&pageNum=0&refId=rBRjARbx46NkPhqRuEkN0g%3D%3D&trackingId=2XLttkyfYoqWIpLfsyeoCA%3D%3D",
+  "company": "LinkedIn",
+  "title": "Software Engineer- Full stack (MSFT)",
+  "location": "",
+  "url": "https://in.linkedin.com/jobs/view/software-engineer-full-stack-msft-at-linkedin-4503037962?position=5&pageNum=0&refId=rBRjARbx46NkPhqRuEkN0g%3D%3D&trackingId=2XLttkyfYoqWIpLfsyeoCA%3D%3D",
+  "posted": null,
+  "dept": "",
+  "comp": "",
+  "tier": 1,
+  "segment": "Big Tech/MNC",
+  "location_group": "Unknown (check page)",
+  "min_years": null,
+  "exp_note": "",
+  "fit": "open",
+  "role_type": "Full-stack",
+  "skills_matched": [
+   "Networking basics"
+  ],
+  "skills_to_learn": [],
+  "match_pct": 100,
+  "priority": 9.0,
+  "est_ctc_lpa": "40-50",
+  "found_at": "2026-12-29T02:51:58.889698+00:00",
+  "first_check": false,
+  "ai_reason": "No experience or specific requirements are stated in the generic website text.",
+  "ai_by": "gemini"
+ },
+ {
   "id": "HPE (incl. Juniper Networks)::/job/Bengaluru-Karntaka-India/Cloud-Developer_1219525-2",
   "company": "HPE (incl. Juniper Networks)",
   "title": "Cloud Developer",
