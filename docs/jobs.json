@@ -1,5 +1,33 @@
 [
  {
+  "id": "LinkedIn::https://in.linkedin.com/jobs/view/software-engineer-full-stack-msft-at-linkedin-4503037962?position=5&pageNum=0&refId=jjd8weBmSmQF0ZAPQDsGsQ%3D%3D&trackingId=L7gul%2F3TFVJNcO8z%2B2g86w%3D%3D",
+  "company": "LinkedIn",
+  "title": "Software Engineer- Full stack (MSFT)",
+  "location": "",
+  "url": "https://in.linkedin.com/jobs/view/software-engineer-full-stack-msft-at-linkedin-4503037962?position=5&pageNum=0&refId=jjd8weBmSmQF0ZAPQDsGsQ%3D%3D&trackingId=L7gul%2F3TFVJNcO8z%2B2g86w%3D%3D",
+  "posted": null,
+  "dept": "",
+  "comp": "",
+  "tier": 1,
+  "segment": "Big Tech/MNC",
+  "location_group": "Unknown (check page)",
+  "min_years": null,
+  "exp_note": "",
+  "fit": "open",
+  "role_type": "Full-stack",
+  "skills_matched": [
+   "Networking basics"
+  ],
+  "skills_to_learn": [],
+  "match_pct": 100,
+  "priority": 9.0,
+  "est_ctc_lpa": "40-50",
+  "found_at": "2026-12-30T05:51:55.253139+00:00",
+  "first_check": false,
+  "ai_reason": "Job description is incomplete/generic LinkedIn landing page text with no specific requirements.",
+  "ai_by": "gemini"
+ },
+ {
   "id": "LinkedIn::https://in.linkedin.com/jobs/view/software-engineer-full-stack-msft-at-linkedin-4503037962?position=5&pageNum=0&refId=yL5J38R0nq9tLbH589qPow%3D%3D&trackingId=D2sxGcI0UvZKkcJc%2Fu9GnA%3D%3D",
   "company": "LinkedIn",
   "title": "Software Engineer- Full stack (MSFT)",
